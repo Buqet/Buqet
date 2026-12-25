@@ -39,14 +39,13 @@
 - 🤝 **Open to:** interesting ideas and collaboration
 - ⚡ **Motto:** make it simple, make it beautiful, make it work
 
-## 🛠 Tech stack
-
-<!-- Замени список после i= на технологии, которые действительно используешь -->
+## ⌬ Stack
 
 <div align="center">
   <img
-    src="https://skillicons.dev/icons?i=html,css,js,ts,react,nodejs,python,git,github,docker,linux,vscode&perline=6"
-    alt="Tech stack"
+    src="./assets/stack.svg"
+    width="100%"
+    alt="Buqet's stack: Rust, Zig, Nim, Odin and Ruby"
   />
 </div>
 
