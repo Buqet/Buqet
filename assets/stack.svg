@@ -1,118 +1,322 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200" font-family="'JetBrains Mono', SFMono-Regular, Consolas, monospace">
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="1200"
+  height="620"
+  viewBox="0 0 1200 620"
+  role="img"
+  aria-labelledby="title desc"
+>
+  <title id="title">Buqet — Technology Stack</title>
+  <desc id="desc">
+    Static technology stack featuring Rust, Zig, Nim, Odin and Ruby.
+  </desc>
+
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#161B22"/>
-      <stop offset="1" stop-color="#0D1117"/>
+    <linearGradient id="background" x1="0" y1="0" x2="1200" y2="620" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0D1117"/>
+      <stop offset="1" stop-color="#090D13"/>
     </linearGradient>
+
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path
+        d="M48 0H0V48"
+        fill="none"
+        stroke="#94A3B8"
+        stroke-opacity="0.045"
+      />
+    </pattern>
   </defs>
 
-  <!-- RUST -->
-  <g transform="translate(10,14)">
-    <g>
-      <animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="4s" begin="0s" repeatCount="indefinite"/>
-      <rect width="160" height="176" rx="16" fill="url(#bg)" stroke="#F74C00" stroke-opacity=".55" stroke-width="1.5"/>
-      <circle cx="80" cy="58" r="40" fill="#F74C00" opacity=".08">
-        <animate attributeName="opacity" values=".06;.18;.06" dur="3s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="80" cy="58" r="34" fill="none" stroke="#F74C00" stroke-width="1.5" stroke-dasharray="5 7">
-        <animateTransform attributeName="transform" type="rotate" from="0 80 58" to="360 80 58" dur="12s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="80" cy="58" r="25" fill="#0D1117" stroke="#F74C00"/>
-      <text x="80" y="65" text-anchor="middle" font-size="20" font-weight="700" fill="#F74C00">Rs</text>
-      <text x="80" y="118" text-anchor="middle" font-size="20" font-weight="700" fill="#E6EDF3">Rust</text>
-      <text x="80" y="138" text-anchor="middle" font-size="12" fill="#8B949E">safe • fast</text>
-      <rect x="20" y="152" width="120" height="4" rx="2" fill="#21262D"/>
-      <rect x="20" y="152" width="20" height="4" rx="2" fill="#F74C00">
-        <animate attributeName="width" values="20;120;20" dur="3.5s" repeatCount="indefinite"/>
-      </rect>
-    </g>
+  <!-- Canvas -->
+  <rect
+    x="1"
+    y="1"
+    width="1198"
+    height="618"
+    rx="28"
+    fill="url(#background)"
+    stroke="#263140"
+  />
+  <rect
+    x="1"
+    y="1"
+    width="1198"
+    height="618"
+    rx="28"
+    fill="url(#grid)"
+  />
+
+  <!-- Header -->
+  <g
+    font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+    font-size="12"
+    letter-spacing="2"
+  >
+    <text x="48" y="50" fill="#8B949E">BUQET / STACK</text>
+    <text x="1152" y="50" text-anchor="end" fill="#6E7681">
+      05 LANGUAGES
+    </text>
   </g>
 
-  <!-- ZIG -->
-  <g transform="translate(190,14)">
-    <g>
-      <animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="4s" begin="0.4s" repeatCount="indefinite"/>
-      <rect width="160" height="176" rx="16" fill="url(#bg)" stroke="#F7A41D" stroke-opacity=".55" stroke-width="1.5"/>
-      <circle cx="80" cy="58" r="40" fill="#F7A41D" opacity=".08">
-        <animate attributeName="opacity" values=".06;.18;.06" dur="3s" begin="0.4s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="80" cy="58" r="34" fill="none" stroke="#F7A41D" stroke-width="1.5" stroke-dasharray="5 7">
-        <animateTransform attributeName="transform" type="rotate" from="360 80 58" to="0 80 58" dur="12s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="80" cy="58" r="25" fill="#0D1117" stroke="#F7A41D"/>
-      <text x="80" y="66" text-anchor="middle" font-size="22" font-weight="700" fill="#F7A41D">Z</text>
-      <text x="80" y="118" text-anchor="middle" font-size="20" font-weight="700" fill="#E6EDF3">Zig</text>
-      <text x="80" y="138" text-anchor="middle" font-size="12" fill="#8B949E">simple • explicit</text>
-      <rect x="20" y="152" width="120" height="4" rx="2" fill="#21262D"/>
-      <rect x="20" y="152" width="20" height="4" rx="2" fill="#F7A41D">
-        <animate attributeName="width" values="20;120;20" dur="3.5s" begin="0.4s" repeatCount="indefinite"/>
-      </rect>
-    </g>
+  <path d="M48 80H1152" stroke="#94A3B8" stroke-opacity="0.12"/>
+
+  <!-- Heading -->
+  <g font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif">
+    <text
+      x="48"
+      y="150"
+      fill="#F0F6FC"
+      font-size="52"
+      font-weight="750"
+      letter-spacing="-1.5"
+    >
+      Different strengths.
+      <tspan fill="#58A6FF">One toolbox.</tspan>
+    </text>
+
+    <text x="48" y="190" fill="#8B949E" font-size="17">
+      A deliberate stack for systems, performance and expressive code.
+    </text>
   </g>
 
-  <!-- NIM -->
-  <g transform="translate(370,14)">
-    <g>
-      <animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="4s" begin="0.8s" repeatCount="indefinite"/>
-      <rect width="160" height="176" rx="16" fill="url(#bg)" stroke="#FFE953" stroke-opacity=".55" stroke-width="1.5"/>
-      <circle cx="80" cy="58" r="40" fill="#FFE953" opacity=".08">
-        <animate attributeName="opacity" values=".06;.18;.06" dur="3s" begin="0.8s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="80" cy="58" r="34" fill="none" stroke="#FFE953" stroke-width="1.5" stroke-dasharray="5 7">
-        <animateTransform attributeName="transform" type="rotate" from="0 80 58" to="360 80 58" dur="12s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="80" cy="58" r="25" fill="#0D1117" stroke="#FFE953"/>
-      <text x="80" y="66" text-anchor="middle" font-size="22" font-weight="700" fill="#FFE953">N</text>
-      <text x="80" y="118" text-anchor="middle" font-size="20" font-weight="700" fill="#E6EDF3">Nim</text>
-      <text x="80" y="138" text-anchor="middle" font-size="12" fill="#8B949E">elegant • compiled</text>
-      <rect x="20" y="152" width="120" height="4" rx="2" fill="#21262D"/>
-      <rect x="20" y="152" width="20" height="4" rx="2" fill="#FFE953">
-        <animate attributeName="width" values="20;120;20" dur="3.5s" begin="0.8s" repeatCount="indefinite"/>
-      </rect>
-    </g>
+  <!-- Rust -->
+  <g font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif">
+    <rect
+      x="48" y="230" width="208" height="280" rx="24"
+      fill="#111821" stroke="#263140"
+    />
+    <path d="M72 230H232" stroke="#F74C00" stroke-width="4" stroke-linecap="round"/>
+
+    <text
+      x="72" y="270"
+      fill="#F74C00"
+      font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+      font-size="12"
+      letter-spacing="2"
+    >01</text>
+
+    <text
+      x="232" y="270"
+      text-anchor="end"
+      fill="#6E7681"
+      font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+      font-size="10"
+      letter-spacing="1.5"
+    >SYSTEMS</text>
+
+    <rect
+      x="72" y="296" width="54" height="54" rx="16"
+      fill="#F74C00" fill-opacity="0.1"
+      stroke="#F74C00" stroke-opacity="0.35"
+    />
+    <text
+      x="99" y="333"
+      text-anchor="middle"
+      fill="#F74C00"
+      font-size="27"
+      font-weight="750"
+    >R</text>
+
+    <text x="72" y="404" fill="#F0F6FC" font-size="29" font-weight="700">
+      Rust
+    </text>
+    <text x="72" y="440" fill="#8B949E" font-size="15">Safe. Fast.</text>
+    <text x="72" y="464" fill="#8B949E" font-size="15">Fearless.</text>
   </g>
 
-  <!-- ODIN -->
-  <g transform="translate(550,14)">
-    <g>
-      <animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="4s" begin="1.2s" repeatCount="indefinite"/>
-      <rect width="160" height="176" rx="16" fill="url(#bg)" stroke="#60AFFE" stroke-opacity=".55" stroke-width="1.5"/>
-      <circle cx="80" cy="58" r="40" fill="#60AFFE" opacity=".08">
-        <animate attributeName="opacity" values=".06;.18;.06" dur="3s" begin="1.2s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="80" cy="58" r="34" fill="none" stroke="#60AFFE" stroke-width="1.5" stroke-dasharray="5 7">
-        <animateTransform attributeName="transform" type="rotate" from="360 80 58" to="0 80 58" dur="12s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="80" cy="58" r="25" fill="#0D1117" stroke="#60AFFE"/>
-      <text x="80" y="66" text-anchor="middle" font-size="22" font-weight="700" fill="#60AFFE">Ø</text>
-      <text x="80" y="118" text-anchor="middle" font-size="20" font-weight="700" fill="#E6EDF3">Odin</text>
-      <text x="80" y="138" text-anchor="middle" font-size="12" fill="#8B949E">data-oriented</text>
-      <rect x="20" y="152" width="120" height="4" rx="2" fill="#21262D"/>
-      <rect x="20" y="152" width="20" height="4" rx="2" fill="#60AFFE">
-        <animate attributeName="width" values="20;120;20" dur="3.5s" begin="1.2s" repeatCount="indefinite"/>
-      </rect>
-    </g>
+  <!-- Zig -->
+  <g font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif">
+    <rect
+      x="272" y="230" width="208" height="280" rx="24"
+      fill="#111821" stroke="#263140"
+    />
+    <path d="M296 230H456" stroke="#F7A41D" stroke-width="4" stroke-linecap="round"/>
+
+    <text
+      x="296" y="270"
+      fill="#F7A41D"
+      font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+      font-size="12"
+      letter-spacing="2"
+    >02</text>
+
+    <text
+      x="456" y="270"
+      text-anchor="end"
+      fill="#6E7681"
+      font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+      font-size="10"
+      letter-spacing="1.5"
+    >SYSTEMS</text>
+
+    <rect
+      x="296" y="296" width="54" height="54" rx="16"
+      fill="#F7A41D" fill-opacity="0.1"
+      stroke="#F7A41D" stroke-opacity="0.35"
+    />
+    <text
+      x="323" y="333"
+      text-anchor="middle"
+      fill="#F7A41D"
+      font-size="27"
+      font-weight="750"
+    >Z</text>
+
+    <text x="296" y="404" fill="#F0F6FC" font-size="29" font-weight="700">
+      Zig
+    </text>
+    <text x="296" y="440" fill="#8B949E" font-size="15">Simple. Explicit.</text>
+    <text x="296" y="464" fill="#8B949E" font-size="15">Powerful.</text>
   </g>
 
-  <!-- RUBY -->
-  <g transform="translate(730,14)">
-    <g>
-      <animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="4s" begin="1.6s" repeatCount="indefinite"/>
-      <rect width="160" height="176" rx="16" fill="url(#bg)" stroke="#CC342D" stroke-opacity=".6" stroke-width="1.5"/>
-      <circle cx="80" cy="58" r="40" fill="#CC342D" opacity=".08">
-        <animate attributeName="opacity" values=".06;.2;.06" dur="3s" begin="1.6s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="80" cy="58" r="34" fill="none" stroke="#CC342D" stroke-width="1.5" stroke-dasharray="5 7">
-        <animateTransform attributeName="transform" type="rotate" from="0 80 58" to="360 80 58" dur="12s" repeatCount="indefinite"/>
-      </circle>
-      <circle cx="80" cy="58" r="25" fill="#0D1117" stroke="#CC342D"/>
-      <text x="80" y="65" text-anchor="middle" font-size="20" font-weight="700" fill="#FF5A52">Rb</text>
-      <text x="80" y="118" text-anchor="middle" font-size="20" font-weight="700" fill="#E6EDF3">Ruby</text>
-      <text x="80" y="138" text-anchor="middle" font-size="12" fill="#8B949E">joyful • expressive</text>
-      <rect x="20" y="152" width="120" height="4" rx="2" fill="#21262D"/>
-      <rect x="20" y="152" width="20" height="4" rx="2" fill="#CC342D">
-        <animate attributeName="width" values="20;120;20" dur="3.5s" begin="1.6s" repeatCount="indefinite"/>
-      </rect>
-    </g>
+  <!-- Nim -->
+  <g font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif">
+    <rect
+      x="496" y="230" width="208" height="280" rx="24"
+      fill="#111821" stroke="#263140"
+    />
+    <path d="M520 230H680" stroke="#FFE953" stroke-width="4" stroke-linecap="round"/>
+
+    <text
+      x="520" y="270"
+      fill="#FFE953"
+      font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+      font-size="12"
+      letter-spacing="2"
+    >03</text>
+
+    <text
+      x="680" y="270"
+      text-anchor="end"
+      fill="#6E7681"
+      font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+      font-size="10"
+      letter-spacing="1.5"
+    >COMPILED</text>
+
+    <rect
+      x="520" y="296" width="54" height="54" rx="16"
+      fill="#FFE953" fill-opacity="0.08"
+      stroke="#FFE953" stroke-opacity="0.3"
+    />
+    <text
+      x="547" y="333"
+      text-anchor="middle"
+      fill="#FFE953"
+      font-size="27"
+      font-weight="750"
+    >N</text>
+
+    <text x="520" y="404" fill="#F0F6FC" font-size="29" font-weight="700">
+      Nim
+    </text>
+    <text x="520" y="440" fill="#8B949E" font-size="15">Expressive.</text>
+    <text x="520" y="464" fill="#8B949E" font-size="15">Efficient.</text>
+  </g>
+
+  <!-- Odin -->
+  <g font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif">
+    <rect
+      x="720" y="230" width="208" height="280" rx="24"
+      fill="#111821" stroke="#263140"
+    />
+    <path d="M744 230H904" stroke="#38BDF8" stroke-width="4" stroke-linecap="round"/>
+
+    <text
+      x="744" y="270"
+      fill="#38BDF8"
+      font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+      font-size="12"
+      letter-spacing="2"
+    >04</text>
+
+    <text
+      x="904" y="270"
+      text-anchor="end"
+      fill="#6E7681"
+      font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+      font-size="10"
+      letter-spacing="1.5"
+    >SYSTEMS</text>
+
+    <rect
+      x="744" y="296" width="54" height="54" rx="16"
+      fill="#38BDF8" fill-opacity="0.1"
+      stroke="#38BDF8" stroke-opacity="0.35"
+    />
+    <text
+      x="771" y="333"
+      text-anchor="middle"
+      fill="#38BDF8"
+      font-size="27"
+      font-weight="750"
+    >O</text>
+
+    <text x="744" y="404" fill="#F0F6FC" font-size="29" font-weight="700">
+      Odin
+    </text>
+    <text x="744" y="440" fill="#8B949E" font-size="15">Practical.</text>
+    <text x="744" y="464" fill="#8B949E" font-size="15">Data-oriented.</text>
+  </g>
+
+  <!-- Ruby -->
+  <g font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif">
+    <rect
+      x="944" y="230" width="208" height="280" rx="24"
+      fill="#111821" stroke="#263140"
+    />
+    <path d="M968 230H1128" stroke="#FF6B6B" stroke-width="4" stroke-linecap="round"/>
+
+    <text
+      x="968" y="270"
+      fill="#FF6B6B"
+      font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+      font-size="12"
+      letter-spacing="2"
+    >05</text>
+
+    <text
+      x="1128" y="270"
+      text-anchor="end"
+      fill="#6E7681"
+      font-family="ui-monospace, SFMono-Regular, Menlo, monospace"
+      font-size="10"
+      letter-spacing="1.5"
+    >DYNAMIC</text>
+
+    <rect
+      x="968" y="296" width="54" height="54" rx="16"
+      fill="#FF6B6B" fill-opacity="0.1"
+      stroke="#FF6B6B" stroke-opacity="0.35"
+    />
+    <text
+      x="995" y="332"
+      text-anchor="middle"
+      fill="#FF6B6B"
+      font-size="23"
+      font-weight="750"
+    >Rb</text>
+
+    <text x="968" y="404" fill="#F0F6FC" font-size="29" font-weight="700">
+      Ruby
+    </text>
+    <text x="968" y="440" fill="#8B949E" font-size="15">Productive.</text>
+    <text x="968" y="464" fill="#8B949E" font-size="15">Expressive.</text>
+  </g>
+
+  <!-- Footer -->
+  <path d="M48 552H1152" stroke="#94A3B8" stroke-opacity="0.12"/>
+
+  <g
+    font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+    font-size="10"
+    letter-spacing="1.6"
+  >
+    <text x="48" y="582" fill="#6E7681">
+      CHOSEN FOR THE TASK. NOT FOR THE HYPE.
+    </text>
+    <text x="1152" y="582" text-anchor="end" fill="#6E7681">
+      RUST / ZIG / NIM / ODIN / RUBY
+    </text>
   </g>
 </svg>
