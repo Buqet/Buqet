@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="304" viewBox="0 0 800 304" font-family="'JetBrains Mono', SFMono-Regular, Consolas, monospace" font-size="15">
+  <defs>
+    <clipPath id="c0"><rect x="36" y="57" height="26" width="0">
+      <animate attributeName="width" values="0;0;200;200;0" keyTimes="0;0.03125;0.10625;0.94;1" dur="16s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <clipPath id="c1"><rect x="36" y="103" height="26" width="0">
+      <animate attributeName="width" values="0;0;320;320;0" keyTimes="0;0.20625;0.28125;0.94;1" dur="16s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <clipPath id="c2"><rect x="36" y="149" height="26" width="0">
+      <animate attributeName="width" values="0;0;240;240;0" keyTimes="0;0.38125;0.45625;0.94;1" dur="16s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <clipPath id="c3"><rect x="36" y="195" height="26" width="0">
+      <animate attributeName="width" values="0;0;210;210;0" keyTimes="0;0.55625;0.63125;0.94;1" dur="16s" repeatCount="indefinite"/>
+    </rect></clipPath>
+    <clipPath id="c4"><rect x="36" y="241" height="26" width="0">
+      <animate attributeName="width" values="0;0;150;150;0" keyTimes="0;0.73125;0.80625;0.94;1" dur="16s" repeatCount="indefinite"/>
+    </rect></clipPath>
+  </defs>
+
+  <!-- Window -->
+  <rect x="1" y="1" width="798" height="302" rx="14" fill="#0D1117" stroke="#30363D" stroke-width="2"/>
+  <line x1="1" y1="40" x2="799" y2="40" stroke="#21262D"/>
+  <circle cx="24" cy="20" r="6" fill="#FF5F56"/>
+  <circle cx="46" cy="20" r="6" fill="#FFBD2E"/>
+  <circle cx="68" cy="20" r="6" fill="#27C93F"/>
+  <text x="400" y="25" text-anchor="middle" font-size="13" fill="#8B949E">buqet@dev: ~/projects</text>
+
+  <!-- Rust -->
+  <text x="36" y="76" fill="#E6EDF3" clip-path="url(#c0)"><tspan fill="#3FB950">$</tspan> cargo run --release</text>
+  <text x="36" y="98" fill="#F74C00" opacity="0">✓ Finished release [optimized] target(s)
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.11875;0.1375;0.94;1" dur="16s" repeatCount="indefinite"/>
+  </text>
+
+  <!-- Zig -->
+  <text x="36" y="122" fill="#E6EDF3" clip-path="url(#c1)"><tspan fill="#3FB950">$</tspan> zig build -Doptimize=ReleaseFast</text>
+  <text x="36" y="144" fill="#F7A41D" opacity="0">✓ Build Summary: 3/3 steps succeeded
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.29375;0.3125;0.94;1" dur="16s" repeatCount="indefinite"/>
+  </text>
+
+  <!-- Nim -->
+  <text x="36" y="168" fill="#E6EDF3" clip-path="url(#c2)"><tspan fill="#3FB950">$</tspan> nimble build -d:release</text>
+  <text x="36" y="190" fill="#FFE953" opacity="0">✓ Success: build completed
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.46875;0.4875;0.94;1" dur="16s" repeatCount="indefinite"/>
+  </text>
+
+  <!-- Odin -->
+  <text x="36" y="214" fill="#E6EDF3" clip-path="url(#c3)"><tspan fill="#3FB950">$</tspan> odin run . -o:speed</text>
+  <text x="36" y="236" fill="#60AFFE" opacity="0">✓ Compiled with data-oriented love
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.64375;0.6625;0.94;1" dur="16s" repeatCount="indefinite"/>
+  </text>
+
+  <!-- Ruby -->
+  <text x="36" y="260" fill="#E6EDF3" clip-path="url(#c4)"><tspan fill="#3FB950">$</tspan> ruby hello.rb</text>
+  <text x="36" y="282" fill="#FF5A52" opacity="0">✓ Hello, world! Ruby is joyful
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.81875;0.8375;0.94;1" dur="16s" repeatCount="indefinite"/>
+  </text>
+</svg>
